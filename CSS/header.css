@@ -1,0 +1,121 @@
+header{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 999;
+
+    background: rgba(255, 255, 255, 0.1);
+
+    backdrop-filter: blur(8px) saturate(140%);
+    -webkit-backdrop-filter: blur(8px) saturate(140%);
+
+    border: 1px solid rgba(255, 255, 255, 0.08);
+
+    box-shadow: 
+        0 8px 32px 0 rgba(0, 0, 0, 0.1),
+        inset 0 1px 1px 0 rgba(255, 255, 255, 0.2),
+        inset 0 -1px 1px 0 rgba(255, 255, 255, 0.15);
+}
+
+header .logo{
+    color: #fff;
+    font-size: 4.2rem;
+    font-family: "BBH Bartle", sans-serif;
+    white-space: nowrap
+}
+
+.header_wrap{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 7rem;
+    
+    font-family: 'Pretendard';
+}
+
+header nav{
+    display: flex;
+    gap: 2rem;
+}
+
+.gnb{
+    display: flex;
+    gap: 5rem;
+    color: #fff;
+    position: relative;
+}
+
+.gnb li{
+    font-size: 1.8rem;
+    font-weight: 900;
+    text-transform: uppercase;
+}
+.gnb li a{
+    display: inline-block;
+}
+.gnb li a.on{
+    color: #FFD256;
+    text-shadow: 0 4px 4px rgba(0, 0, 0, 0.3);
+}
+
+.bar {
+    position: absolute;
+    left: 0;
+    bottom: -1rem;
+    width: 0;
+    height: 3px;
+    background: #fff;
+    transition: 0.3s ease-in;
+    z-index: 100;
+    border-radius: 3rem;
+    box-shadow: 0 0 0.8rem rgba(255, 255, 255, 0.8);
+}
+
+
+.mob_menu{
+    position: relative;
+    width: 2.4rem;
+    height: 2rem;
+    
+    display: flex;
+    flex-direction: column;
+
+    display: none;
+}
+.mob_menu span{
+    position: absolute;
+    background-color: #fff;
+    width: 2.4rem;
+    height: 0.2rem;
+    text-indent: -9999px;
+    z-index: 110;
+    transition: 0.2s;
+}
+.mob_menu span:nth-child(1){
+    top: 0;
+}
+.mob_menu span:nth-child(2){
+    top: 50%;
+    transform: translateY(-50%);
+}
+.mob_menu span:nth-child(3){
+    bottom: 0;
+}
+
+nav.mOpen .mob_menu{
+    display: flex;
+}
+
+nav.mOpen .mob_menu span:nth-child(1){
+    top: 50%;
+    transform: rotate(45deg);
+}
+nav.mOpen .mob_menu span:nth-child(2){
+    transform: scale(0);
+    opacity: 0;
+}
+nav.mOpen .mob_menu span:nth-child(3){
+    top: 50%;
+    transform: rotate(-45deg);
+}
