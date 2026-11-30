@@ -1,0 +1,107 @@
+/* ============ .prodWatcha ============ */
+.prodWatcha .prod_left,
+.prodWatcha .prod_right{
+    border-top: 2px solid #cf7e99;
+    border-bottom: 2px solid #cf7e99;
+}
+
+.prodWatcha .prod_left{
+    border-left: 2px solid #cf7e99;
+}
+.prodWatcha .prod_left::after {
+    border-right: 3px dashed #cf7e99;
+}
+
+.prodWatcha .line{
+    background-color: #cf7e99;
+}
+
+.prodWatcha .prod_right{
+    border-right: 2px solid #cf7e99;
+
+    background: linear-gradient(to bottom,
+        rgba(255, 5, 88, 0.4) 0%,
+        rgba(255, 78, 137, 0.3) 20%,
+        rgba(255, 255, 255, 0.3) 45%,
+        rgba(255, 255, 255, 0.5) 60%,
+        rgba(94, 94, 94, 0.3) 75%,
+        rgba(0, 0, 0, 0.5) 100%
+    ), #fff;
+}
+
+.prodWatcha .prod_right .prod_bg img{
+    filter: grayscale(0);
+    opacity: 1;
+}
+
+.prodWatcha .prod_txt_list li{
+    color: #f7f7f7;
+}
+
+.prodWatcha .more_btn,
+.prodWatcha .link_btn{
+    background-color: #ff0558;
+}
+.prodWatcha .more_btn:hover,
+.prodWatcha .link_btn:hover{
+    background-color: #be003f;
+}
+
+.prodWatcha .close_btn i{
+    color: #ff0558;
+}
+.prodWatcha .popUp_wrap{
+    border: 2px solid #cf7e99;
+}
+/* ============ .prodWatcha END ============ */
+
+
+
+/* ============ .prodlamy ============ */
+.prodlamy .prod_bg {
+    filter: grayscale(0);
+    opacity: 0.4;
+    width: 20vw;
+}
+.prodlamy .prod_bg img{
+    filter: brightness(0) invert(0);
+}
+/* ============ .prodlamy END ============ */
+
+
+
+/* ============ .prodportfolio ============ */
+.prodportfolio .prod_bg {
+    filter: grayscale(0);
+    opacity: 0.5;
+    width: auto;
+}
+.prodportfolio .prod_bg p{
+    display: inline-block;
+    color: #666;
+    font-size: 5rem;
+    font-family: "BBH Bartle", sans-serif;
+    width: 60rem;
+    white-space: nowrap
+}
+
+@media (max-width: 992px) {
+    .prodportfolio .prod_bg p{
+        font-size: 4rem;
+        width: auto;
+    }
+}
+
+@media (max-width: 768px) {
+    .prodportfolio .prod_bg p{
+        font-size: 3.2rem;
+        width: auto;
+    }
+}
+
+@media (max-width: 576px) {
+    .prodportfolio .prod_bg p{
+        font-size: 2.6rem;
+    }
+}
+/* ============ .prodportfolio END ============ */
