@@ -1,0 +1,233 @@
+/* ============ .prodWatcha ============ */
+.prodWatcha .prod_left,
+.prodWatcha .prod_right{
+    border-top: 2px solid #cf7e99;
+    border-bottom: 2px solid #cf7e99;
+}
+
+.prodWatcha .prod_left{
+    border-left: 2px solid #cf7e99;
+}
+.prodWatcha .prod_left::after {
+    border-right: 3px dashed #cf7e99;
+}
+
+.prodWatcha .line{
+    background-color: #cf7e99;
+}
+
+.prodWatcha .prod_right{
+    border-right: 2px solid #cf7e99;
+
+    background: linear-gradient(to bottom,
+        rgba(255, 5, 88, 0.4) 0%,
+        rgba(255, 78, 137, 0.3) 20%,
+        rgba(255, 255, 255, 0.3) 45%,
+        rgba(255, 255, 255, 0.5) 60%,
+        rgba(94, 94, 94, 0.3) 75%,
+        rgba(0, 0, 0, 0.5) 100%
+    ), #f7f7f7;
+}
+
+.prodWatcha .prod_right .prod_bg img{
+    filter: grayscale(0);
+    opacity: 1;
+}
+
+.prodWatcha .prod_tit h2{
+    color: #26141B;
+}
+.prodWatcha .sub{
+    color: #381d28;
+}
+
+.prodWatcha .prod_txt_list li{
+    color: #f7f7f7;
+}
+
+.prodWatcha .more_btn,
+.prodWatcha .link_btn{
+    background-color: #ff0558;
+}
+.prodWatcha .more_btn:hover,
+.prodWatcha .link_btn:hover{
+    background-color: #be003f;
+}
+
+.prodWatcha .close_btn i{
+    color: #ff0558;
+}
+.prodWatcha .popUp_wrap{
+    border: 2px solid #cf7e99;
+}
+
+@media (max-width: 768px) {
+    .prodWatcha .prod_left{
+        border-right: 2px solid #cf7e99;
+    }
+    .prodWatcha .prod_left::after {
+        border-right: 0;
+    }
+}
+/* ============ .prodWatcha END ============ */
+
+
+
+/* ============ .prodLamy ============ */
+.prodLamy .prod_left,
+.prodLamy .prod_right{
+    border-top: 2px solid #8696CA;
+    border-bottom: 2px solid #8696CA;
+}
+
+.prodLamy .prod_left{
+    border-left: 2px solid #8696CA;
+}
+.prodLamy .prod_left::after {
+    border-right: 3px dashed #8696CA;
+}
+
+.prodLamy .line{
+    background-color: #8696CA;
+}
+
+.prodLamy .prod_right{
+    border-right: 2px solid #8696CA;
+
+    background: linear-gradient(to bottom,
+        rgba(134, 150, 202, 0.6) 0%,
+        rgba(134, 150, 202, 0.4) 30%,
+        rgba(255, 255, 255, 0.5) 45%
+    ), #f7f7f7;
+}
+
+.prodLamy .more_btn,
+.prodLamy .link_btn{
+    background-color: #8696CA;
+}
+.prodLamy .more_btn:hover,
+.prodLamy .link_btn:hover{
+    background-color: #444c68;
+}
+
+.prodLamy .close_btn i{
+    color: #8696CA;
+}
+.prodLamy .popUp_wrap{
+    border: 2px solid #8696CA;
+}
+
+.prodLamy .prod_bg{
+    filter: grayscale(0);
+    opacity: 0.4;
+    width: 20vw;
+}
+.prodLamy .prod_bg img,
+.prodLamy .popUp_wrap figure img {
+    filter: brightness(0) invert(0);
+}
+.prodLamy .popUp_wrap figure img {
+    width: 30rem;
+}
+
+@media (max-width: 768px) {
+    .prodLamy .prod_left{
+        border-right: 2px solid #8696CA;
+    }
+    .prodLamy .prod_left::after {
+        border-right: 0;
+    }
+}
+/* ============ .prodLamy END ============ */
+
+
+
+/* ============ .prodPortfolio ============ */
+.prodPortfolio .prod_left,
+.prodPortfolio .prod_right{
+    border-top: 2px solid #a53838;
+    border-bottom: 2px solid #a53838;
+}
+
+.prodPortfolio .prod_left{
+    border-left: 2px solid #a53838;
+}
+.prodPortfolio .prod_left::after {
+    border-right: 3px dashed #a53838;
+}
+
+.prodPortfolio .line{
+    background-color: #a53838;
+}
+
+.prodPortfolio .prod_right{
+    border-right: 2px solid #a53838;
+
+    background: linear-gradient(to bottom,
+        rgba(255, 107, 107, 0.5) 0%,
+        rgba(211, 77, 77, 0.4) 20%,
+        rgba(255, 255, 255, 0.5) 45%
+    ), #f7f7f7;
+}
+
+.prodPortfolio .sub{
+    color: #332323;
+}
+
+.prodPortfolio .more_btn,
+.prodPortfolio .link_btn{
+    background-color: #a53838;
+}
+.prodPortfolio .more_btn:hover,
+.prodPortfolio .link_btn:hover{
+    background-color: #662121;
+}
+
+.prodPortfolio .close_btn i{
+    color: #a53838;
+}
+.prodPortfolio .popUp_wrap{
+    border: 2px solid #a53838;
+}
+
+.prodPortfolio .prod_bg {
+    filter: grayscale(0);
+    opacity: 0.5;
+    width: auto;
+}
+.prodPortfolio .prod_bg p{
+    display: inline-block;
+    color: #666;
+    font-size: 5rem;
+    font-family: "BBH Bartle", sans-serif;
+    width: 60rem;
+    white-space: nowrap
+}
+
+@media (max-width: 992px) {
+    .prodPortfolio .prod_bg p{
+        font-size: 4rem;
+        width: auto;
+    }
+}
+
+@media (max-width: 768px) {
+    .prodPortfolio .prod_bg p{
+        font-size: 3.2rem;
+        width: auto;
+    }
+
+    .prodPortfolio .prod_left{
+        border-right: 2px solid #a53838;
+    }
+    .prodPortfolio .prod_left::after {
+        border-right: 0;
+    }
+}
+
+@media (max-width: 576px) {
+    .prodPortfolio .prod_bg p{
+        font-size: 2.6rem;
+    }
+}
+/* ============ .prodPortfolio END ============ */
